@@ -1,6 +1,6 @@
 # Mola Gizlilik Politikası
 
-**Yürürlük tarihi:** 21 Kasım 2026 · **Sürüm:** 1.2
+**Yürürlük tarihi:** 9 Aralık 2026 · **Sürüm:** 1.4
 
 Bu metin, KVKK (6698 sayılı Kişisel Verilerin Korunması Kanunu) madde 10 uyarınca aydınlatma metni ve AB Genel Veri
 Koruma Tüzüğü (GDPR) madde 13 uyarınca bilgilendirme olarak hazırlanmıştır. Kısa KVKK aydınlatma metni:
@@ -18,8 +18,8 @@ https://mola.mm-apps.com/kvkk/. Bağlayıcı metin Türkçedir (Bölüm 14).
   aile içinde görünen adın, yalnız ailenizin cihazlarının açabileceği şekilde şifrelenir. Sunucumuz bunları **okuyamaz.**
 - Mola'yı yalnız kendin için (engelleme planları, odak ve çini duvarı) kullanırsan **sunucumuza hiçbir şey gitmez.**
 - Aile kurarsanız Türkiye'deki sunucumuzda yalnız şunlar durur: rastgele üretilmiş kimlikler, şifreli ve en çok 25 saat
-  yaşayan zarflar ve, ebeveyn telefonunda bildirimleri açtıysan, Apple'ın o telefon için ürettiği bildirim jetonu.
-  **Çocuk telefonlarından bildirim jetonu alınmaz.**
+  yaşayan zarflar ve Apple'ın telefon için ürettiği bildirim jetonu (ebeveyn telefonunda yalnız bildirimleri açtıysan;
+  çocuk telefonunda ebeveynin verdiği mola ve kuralların anında ulaşması için, çocuğa bildirim göstermeden).
 - **Seni izlemeyiz,** verilerini **satmayız,** reklam göstermeyiz. Uygulamada analitik ya da çökme raporlama aracı yoktur.
 - Sorun olursa Türkçe ya da İngilizce yaz: **destek@mm-apps.com**
 
@@ -53,7 +53,7 @@ Bunlar sunucumuza **hiç gönderilmez** (aile cihazlarına giden kısım Bölüm
 | Bilgi | Açıklama |
 | --- | --- |
 | Ekran süresi kullanımı | Apple'ın Ekran Süresi sistemi cihazda tutar. Mola yalnız "günlük sınırın şu kadarı doldu" haberini cihazın içinde alır; hangi uygulamada ne kadar kaldığını Mola da öğrenemez. |
-| Uygulama seçimi | Hangi uygulamaların sınırlanacağı Apple'ın seçim ekranında belirlenir ve cihazda kalır. Bu seçim başka bir cihaza ya da sunucuya aktarılamayan, Apple'a özgü belirteçlerdir. |
+| Uygulama seçimi | Hangi uygulamaların sınırlanacağı Apple'ın seçim ekranında belirlenir ve cihazda kalır. Bu seçim başka bir cihaza ya da sunucuya aktarılamayan, Apple'a özgü belirteçlerdir. Bir ailedeysen çocuğun telefonu ebeveyne yalnız **kaç** uygulama, kategori ve sitenin seçili olduğunu şifreli olarak bildirir; hangileri olduğunu bildirmez ve Mola bunu bilemez. |
 | Kurallar, modlar, süre istekleri ve nedenleri | Cihazda saklanır; aile cihazlarına yalnız uçtan uca şifreli gider. |
 | Aile içinde görünen ad | Kurulumda yazdığın ad. Yalnız ailenizin cihazlarında görünür; gerçek adın olmak zorunda değildir. |
 | Engelleme planların, günlük sınırların, kendi odak programların, odak oturumların, günlük odak sürelerin, çini duvarın ve istersen yazdığın "bu zamanı neye ayırıyorum" cümlesi | Yalnız cihazında. |
@@ -83,15 +83,18 @@ adresi ve cihaz bilgisi yazılır, ancak en geç bir saat içinde silinir. Adres
 sayaçlarda bellekte kullanılır. Barındırma sağlayıcımız, kendi yasal yükümlülükleri gereği ağ trafiği kayıtlarını kendi
 sorumluluğunda tutabilir.
 
-### 3.3 Bildirimler (isteğe bağlı, yalnız ebeveyn telefonunda)
+### 3.3 Bildirimler ve anında ulaşma
 
 Bildirimler yalnız **ebeveyn telefonunda** ve yalnız sen açarsan kullanılır. Mola önce ne olacağını kendi ekranında
 anlatır; "Bildirimleri aç"a dokunursan iOS'un sorusu gelir. Açarsan çocuğunun süre isteği, uygulama kapalıyken de sana
 ulaşır. Açmazsan Mola çalışmaya devam eder; istekler uygulamayı açtığında gelir.
 
-**Çocuk telefonlarında bildirim kullanılmaz ve çocuk telefonundan bildirim jetonu alınmaz.** Ebeveynin verdiği mola ya
-da yeni bir kural, çocuğun telefonunda Mola açıldığında ya da iOS uygulamaya arka planda sıra verdiğinde uygulanır. Okul,
-uyku ve günlük sınır gibi planlı kurallar telefonda kayıtlıdır ve internet olmadan da çalışır.
+**Çocuk telefonlarında** Mola, ebeveynin verdiği mola ya da yeni bir kuralın telefona **anında** ulaşabilmesi için,
+telefonun Apple'dan aldığı bildirim jetonunu aile sunucusuna iletir. Bu jeton yalnızca çocuk telefonunu uyandırmak içindir;
+çocuktan ad, e-posta ya da başka bir iletişim bilgisi alınmaz, jeton yalnız rastgele cihaz numarasına bağlıdır. Çocuk
+telefonunda bildirim izni verilmesi gerekmez; izin verilmemişse hiçbir bildirim gösterilmez, telefon yalnız arka planda
+uyandırılır. Çocuk aileden ayrıldığında ya da çıkarıldığında jeton sunucudan **hemen** silinir. Okul, uyku ve günlük sınır
+gibi planlı kurallar telefonda kayıtlıdır ve internet olmadan da çalışır.
 
 | | |
 | --- | --- |
@@ -101,8 +104,13 @@ uyku ve günlük sınır gibi planlı kurallar telefonda kayıtlıdır ve intern
 | **Saklama** | Bildirimleri kapatana (kapattıktan sonra uygulamayı bir kez açtığında jeton sunucudan silinir), aileden ayrılana ya da Apple jetonun geçersiz olduğunu bildirene kadar |
 | **Alıcı** | Apple'ın bildirim hizmeti (Bölüm 4 ve 5) |
 
-Bildirimin içinde ad, aile kimliği ya da mesajın içeriği **yoktur.** Sunucu içeriği okuyamadığı için bildirim yalnız
-"Ailenden yeni bir güncelleme var" der; metni telefonun kendi dilinde gösterir.
+Sunucu içeriği okuyamadığı için gönderdiği bildirim yalnız "Ailenden yeni bir güncelleme var" der ve, sığıyorsa,
+ailenden gelen **şifreli zarfı** taşır (zarfın ve gönderenin rastgele kimliğiyle birlikte). Bu zarfı sunucumuz da
+Apple da okuyamaz; anahtar yalnız aile cihazlarındadır. Bildirimde gördüğün ayrıntıyı ("Deniz 15 dakika daha istiyor"
+gibi) **senin telefonun** zarfı açarak yazar; ad ya da istek metni Apple'a ve sunucumuza okunabilir biçimde gitmez.
+Bildirimin içinde aile kimliği yoktur. Gönderen cihaz, bir zarfın hemen haber verilmesi gerekmeyen türden olduğunu
+(örneğin "uygulandı" onayı) sunucuya tek bir işaretle söyler; böyle bir zarf için bildirim gösterilmez, telefon yalnız
+sessizce uyandırılır. Bildirim geçmişi ekranındaki liste yalnız senin telefonunda tutulur ve 30 gün sonra silinir.
 
 ### 3.4 Bize yazarsan
 
@@ -133,7 +141,7 @@ Verilerini **satmayız** ve reklam amacıyla **paylaşmayız.** Yalnız şu alı
 | **Güzel Hosting** (GNET İnternet Telekomünikasyon A.Ş., Türkiye) | Bölüm 3.2 ve 3.3'teki sunucu verileri | Sunucumuzun bulunduğu sanal sunucu hizmeti; veritabanı ve sunucu yazılımı (açık kaynaklı Supabase) bu sunucuda, bizim işletmemizle çalışır | Barındırma hizmeti sağlayıcı; herkese açık hizmet koşullarıyla çalışır, aramızda ayrıca bir veri işleme sözleşmesi yoktur |
 | **Güzel Hosting**, kurumsal e-posta | Bize yazdığın e-postalar ve yanıtlarımız | Destek adresimiz bu hizmette barındırılır | Aynı |
 | **MailChannels Corporation** (Kanada) | Sana gönderdiğimiz yanıtın içeriği ve e-posta adresin, yalnız iletim sırasında | Güzel Hosting'in posta iletim hizmeti | Güzel Hosting'in alt hizmeti; kendi koşullarıyla çalışır |
-| **Apple** (Apple Distribution International Ltd. ve bağlı şirketleri) | Uygulamanın App Store'dan indirilmesi; aile aboneliğini satın alırsan satın alma işlemi (ödemeyi Apple alır, ödeme bilgilerini biz görmeyiz; abonelik durumunu uygulama cihazında Apple'dan okur ve sunucumuza göndermez); Ekran Süresi ve Aile Paylaşımı (bunlar cihazında Apple'ın sistemidir); ebeveyn telefonunda bildirimleri açtıysan o telefonun bildirim jetonu, uygulamanın kimliği ve içeriksiz bir bildirim, sunucumuzdan; iOS ayarlarında izin verdiysen Apple'ın kendi çökme ve kullanım istatistikleri | App Store, Ekran Süresi, bildirim | Kendi koşulları ve gizlilik politikasıyla çalışır |
+| **Apple** (Apple Distribution International Ltd. ve bağlı şirketleri) | Uygulamanın App Store'dan indirilmesi; aile aboneliğini satın alırsan satın alma işlemi (ödemeyi Apple alır, ödeme bilgilerini biz görmeyiz; abonelik durumunu uygulama cihazında Apple'dan okur ve sunucumuza göndermez); Ekran Süresi ve Aile Paylaşımı (bunlar cihazında Apple'ın sistemidir); ebeveyn telefonunda bildirimleri açtıysan o telefonun bildirim jetonu, uygulamanın kimliği ve genel metinli bir bildirim ile Apple'ın okuyamadığı şifreli zarf, sunucumuzdan; iOS ayarlarında izin verdiysen Apple'ın kendi çökme ve kullanım istatistikleri | App Store, Ekran Süresi, bildirim | Kendi koşulları ve gizlilik politikasıyla çalışır |
 | **Yetkili kamu kurumları ve mahkemeler** | Yalnız hukuken zorunlu olan kadarı | Hukuki yükümlülük | — |
 
 **Üçüncü tarafların kendi koşulları.** Apple, hizmetlerini kendi bağımsız koşulları ve gizlilik politikası altında
@@ -145,13 +153,14 @@ sunulan çevrim içi koşullarını kabul ettik.
 
 - **Aile sunucusundaki veriler Türkiye'de kalır.** Sunucumuz Türkiye'dedir. Bu veriler için ayrıca yedek almıyoruz:
   içerik en çok 25 saat yaşayan şifreli zarflardır.
-- **Apple, bildirimler (yalnız ebeveyn telefonunda ve yalnız açarsan):** Bildirimleri açarsan telefonun Apple'a kendisi
-  kaydolur ve jetonu Apple üretir. Ailenden bir zarf geldiğinde sunucumuz bu jetonu içeriksiz bir bildirimle Türkiye
-  dışındaki Apple sunucularına gönderir; bu, bildirimler açık kaldıkça düzenli olur. Bu gönderim için standart sözleşme,
+- **Apple, bildirimler ve anında ulaşma (ebeveyn telefonunda yalnız açarsan; çocuk telefonunda aile içinde olduğu sürece):**
+  Telefonun Apple'a kendisi kaydolur ve jetonu Apple üretir. Ailenden bir zarf geldiğinde sunucumuz bu jetonu, genel metinli bir bildirim ve Apple'ın okuyamadığı şifreli zarfla Türkiye
+  dışındaki Apple sunucularına gönderir; bu, bildirimler açık kaldıkça (çocuk telefonunda aile içinde kaldıkça) düzenli olur. Bu gönderim için standart sözleşme,
   taahhütname ya da yeterlilik kararı yoktur. Apple kendi koşulları ve gizlilik politikasıyla çalışır
   (https://www.apple.com/legal/privacy/). **Olası riskler:** bu bilgi, Türkiye'dekiyle aynı korumayı sağlamayabilecek
-  bir ülkede işlenebilir; oradaki kamu makamlarının erişimi farklı kurallara bağlı olabilir. İstemiyorsan bildirimleri
-  açma ya da kapat; Mola çalışmaya devam eder. Kapattıktan sonra uygulamayı bir kez açtığında jeton sunucudan silinir
+  bir ülkede işlenebilir; oradaki kamu makamlarının erişimi farklı kurallara bağlı olabilir. İstemiyorsan ebeveyn telefonunda bildirimleri
+  açma ya da kapat; Mola çalışmaya devam eder. Çocuk telefonunda jeton, ebeveynin verdiği mola ve kuralların anında
+  ulaşması için gereklidir; istenmiyorsa çocuk telefonu aileden çıkarılır, jeton silinir ve kurallar gecikmeyle uygulanır. Kapattıktan sonra uygulamayı bir kez açtığında jeton sunucudan silinir
   ve gönderim durur.
 - **E-posta:** Bize yazdığın e-postalar Güzel Hosting'in Türkiye'deki sunucularında saklanır. Sana gönderdiğimiz
   yanıtlar MailChannels Corporation (Kanada; sunucuları Kuzey Amerika'da) üzerinden iletilir; yanıtın içeriği ve e-posta
@@ -159,8 +168,8 @@ sunulan çevrim içi koşullarını kabul ettik.
   verdiğimizde olur.
 - **AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için:** Verilerini telefonun doğrudan Türkiye'deki sunucumuza
   verir ve veriler orada işlenir; Türkiye için bir AB yeterlilik kararı yoktur. GDPR bize, sana bu hizmeti sunduğumuz
-  için uygulanır (m.3/2). Bizim yaptığımız tek aktarım, bildirimleri açan ebeveyn telefonunun jetonunun Apple'a
-  gönderilmesidir; bunun için standart sözleşme maddeleri yoktur ve bu gönderimi, senin açtığın özelliği sunmak için
+  için uygulanır (m.3/2). Bizim yaptığımız tek aktarım, bildirim jetonlarının (ebeveyn telefonunda yalnız bildirimleri açtıysan; çocuk
+  telefonunda aile içinde olduğu sürece) Apple'a gönderilmesidir; bunun için standart sözleşme maddeleri yoktur ve bu gönderimi, senin açtığın özelliği sunmak için
   gerekli görüyoruz (GDPR m.49/1(b)).
 
 ## 6. Ne kadar süre saklıyoruz? (Özet)
@@ -169,7 +178,7 @@ sunulan çevrim içi koşullarını kabul ettik.
 | --- | --- |
 | Tek cihaza giden şifreli zarf | Alınana kadar; en çok 25 saat |
 | Herkese giden şifreli zarf ve alındı kayıtları | En çok 25 saat |
-| Cihaz kaydı (rastgele kimlikler; ebeveynde bildirim jetonu) | Aileden ayrılana, çıkarılana ya da 180 gün sessizliğe kadar |
+| Cihaz kaydı (rastgele kimlikler ve bildirim jetonu) | Aileden ayrılana, çıkarılana ya da 180 gün sessizliğe kadar |
 | Aileden çıkarılan cihaza bırakılan şifreli bildirim | 180 gün |
 | Aileye katılmamış hesap | 2 gün |
 | Aile kaydı | Son cihaz ayrılana kadar |
@@ -232,8 +241,8 @@ Mola bir aile uygulamasıdır ve çocukların cihazlarında çalışmak üzere t
   olduğunu kendi telefonunda onaylar. Ekran Süresi izni, Aile Paylaşımı kuruluysa ebeveynin Apple hesabıyla onaylanır;
   kurulu değilse uygulama bunu açıkça gösterir.
 - **Çocuk cihazından toplananlar:** yalnız Bölüm 3.2'deki rastgele kimlikler ve, bağlantı anında, IP adresi. Çocuktan
-  ad, e-posta, doğum tarihi, konum ya da başka bir iletişim bilgisi istemeyiz; **çocuk cihazından bildirim jetonu
-  alınmaz.** Kurulumda yazılan ad yalnız ailenin cihazlarında görünür, sunucumuz onu okuyamaz ve gerçek ad olmak
+  ad, e-posta, doğum tarihi, konum ya da başka bir iletişim bilgisi istemeyiz; **çocuk cihazından yalnız**, ebeveynin
+  molası ve kuralları anında ulaşsın diye, rastgele cihaz numarasına bağlı **bildirim jetonu alınır** (Bölüm 3.3). Kurulumda yazılan ad yalnız ailenin cihazlarında görünür, sunucumuz onu okuyamaz ve gerçek ad olmak
   zorunda değildir.
 - **Bu kimlikler ne için kullanılır?** Yalnız uygulamanın iç işleyişi için: ailenin cihazları arasında zarf iletmek,
   cihazın aileye ait olduğunu doğrulamak ve sunucuyu kötüye kullanıma karşı korumak. Çocukla iletişim kurmak, profil

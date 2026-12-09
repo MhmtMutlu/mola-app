@@ -1,6 +1,6 @@
 # Mola KVKK Aydınlatma Metni
 
-**Yürürlük tarihi:** 15 Kasım 2026 · **Sürüm:** 1.0
+**Yürürlük tarihi:** 9 Aralık 2026 · **Sürüm:** 1.1
 
 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") madde 10 uyarınca hazırlanmıştır. Ayrıntılı bilgi Gizlilik
 Politikası'ndadır: https://mola.mm-apps.com/gizlilik/
@@ -15,7 +15,7 @@ Politikası'ndadır: https://mola.mm-apps.com/gizlilik/
 | --- | --- | --- |
 | Rastgele hesap numarası ve oturum kayıtları; rastgele aile ve üye kimliği; aile erişim jetonunun özeti; son bağlantı zamanı | Ailenizin cihazları arasında iletimi sağlamak | Sözleşmenin kurulması ve ifası (m.5/2-c) |
 | Uçtan uca şifreli zarflar (içeriğini okuyamayız) | Komut, kural, istek ve yanıtların iletimi | Sözleşmenin kurulması ve ifası (m.5/2-c) |
-| Bildirim jetonu (yalnız ebeveyn telefonunda ve yalnız bildirimleri açarsan; çocuk telefonundan alınmaz) | Yeni bir zarf geldiğinde ebeveynin telefonunu uyandırmak | Senin açtığın özelliğin yerine getirilmesi (m.5/2-c) |
+| Bildirim jetonu (ebeveyn telefonunda yalnız bildirimleri açarsan; çocuk telefonunda aile içinde olduğu sürece, rastgele cihaz numarasına bağlı) | Yeni bir zarf geldiğinde telefonu uyandırmak: ebeveynin bildirimi, çocuğa verilen mola ve kuralların anında ulaşması | Senin açtığın özelliğin yerine getirilmesi (m.5/2-c) |
 | IP adresi (hesabınla saklanmaz; kısa süreli sayaçlarda bellekte kullanılır) | Sunucuyu kötüye kullanıma karşı korumak | Meşru menfaat (m.5/2-f) |
 | E-posta adresin ve yazışmalar (bize yazarsan) | Yanıtlamak, başvuruyu sonuçlandırmak | Meşru menfaat (m.5/2-f), hukuki yükümlülük (m.5/2-ç) |
 
@@ -31,12 +31,12 @@ otomatik yollarla toplanır.
 ## 4. Aktarım
 
 - **Yurt içi:** Sunucumuzun ve destek e-postamızın barındırıldığı Güzel Hosting (GNET İnternet Telekomünikasyon A.Ş.).
-- **Yurt dışı:** Yalnız ebeveyn telefonunda bildirimleri açarsan telefon Apple'a kendisi kaydolur ve jetonu Apple
-  üretir; ailenden bir zarf geldiğinde sunucumuz bu jetonu içeriksiz bir bildirimle Apple'ın yurt dışındaki
+- **Yurt dışı:** Ebeveyn telefonunda bildirimleri açarsan, çocuk telefonunda ise aile içinde olduğu sürece telefon Apple'a kendisi kaydolur ve jetonu Apple
+  üretir; ailenden bir zarf geldiğinde sunucumuz bu jetonu, genel metinli bir bildirim ve Apple'ın okuyamadığı şifreli zarfla Apple'ın yurt dışındaki
   sunucularına gönderir. Bu, bildirimler açık kaldıkça düzenli olur. Bu gönderim için standart sözleşme, taahhütname
-  ya da yeterlilik kararı yoktur. Riskler ve ayrıntı Gizlilik Politikası Bölüm 5'tedir. Bildirimleri açmazsan bu
-  gönderim olmaz; kapatırsan, uygulamayı bir kez açtığında jeton sunucudan silinir ve gönderim durur. Mola iki durumda
-  da çalışmaya devam eder. Sana e-postayla yanıt verirken yanıtımız MailChannels (Kanada) üzerinden iletilir ve orada
+  ya da yeterlilik kararı yoktur. Riskler ve ayrıntı Gizlilik Politikası Bölüm 5'tedir. Ebeveyn telefonunda bildirimleri açmazsan bu
+  gönderim olmaz; kapatırsan, uygulamayı bir kez açtığında jeton sunucudan silinir ve gönderim durur. Çocuk telefonunun
+  jetonu, ebeveynin verdiği mola ve kuralların anında ulaşması için gereklidir; çocuk aileden çıkarılırsa hemen silinir. Sana e-postayla yanıt verirken yanıtımız MailChannels (Kanada) üzerinden iletilir ve orada
   saklanmaz.
 - Yetkili kamu kurumlarına yalnız hukuken zorunlu olan kadarı.
 

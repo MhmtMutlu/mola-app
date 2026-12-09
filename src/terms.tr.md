@@ -1,6 +1,6 @@
 # Mola Kullanım Koşulları
 
-**Yürürlük tarihi:** 21 Kasım 2026 · **Sürüm:** 1.1
+**Yürürlük tarihi:** 9 Aralık 2026 · **Sürüm:** 1.2
 
 ## Kısaca
 
@@ -58,9 +58,9 @@ Kurulumdan önce çocuğunuzla konuşmanızı öneririz: kuralları birlikte koy
   değiştirebilir. Bu yüzden:
   - Bir kural, iOS güncellemesi ya da sistem hatası nedeniyle gecikebilir, erken ya da geç devreye girebilir ya da
     çalışmayabilir. "Bugün kalan süre" yaklaşık bir değerdir.
-  - Ebeveynin verdiği mola ya da yeni bir kural, çocuğun telefonuna **anında ulaşmaz:** çocuğun telefonunda Mola
-    açıldığında ya da iOS uygulamaya arka planda sıra verdiğinde uygulanır (çocuk telefonlarında bildirim
-    kullanmıyoruz). Uygulama, komutun cihazda uygulanıp uygulanmadığını gösterir. Okul, uyku ve günlük sınır gibi
+  - Ebeveynin verdiği mola ya da yeni bir kural, çocuğun telefonuna normalde hemen ulaşır (bildirim jetonuyla telefon
+    arka planda uyandırılır). İnternet, iOS'un arka plan kısıtları ya da telefonun kapalı olması gecikmeye yol açabilir;
+    o durumda komut Mola açıldığında ya da iOS uygulamaya sıra verdiğinde uygulanır. Uygulama, komutun cihazda uygulanıp uygulanmadığını gösterir. Okul, uyku ve günlük sınır gibi
     planlı kurallar telefonda kayıtlıdır ve bundan etkilenmez.
   - Ekran Süresi izni çocuğun cihazında Aile Paylaşımı'ndaki ebeveynin Apple hesabıyla onaylanmadıysa, izin
     Ayarlar'dan kapatılabilir ve uygulama silinebilir. Uygulama bu durumu açıkça söyler.

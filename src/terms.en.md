@@ -1,6 +1,6 @@
 # Mola Terms of Use
 
-**Effective date:** 21 November 2026 · **Version:** 1.1
+**Effective date:** 9 December 2026 · **Version:** 1.2
 
 This is a translation provided for convenience. The binding text is the Turkish version:
 https://mola.mm-apps.com/kosullar/
@@ -60,9 +60,9 @@ We recommend talking with your child before setup: when you set the rules togeth
   Therefore:
   - A rule may be delayed, take effect early or late, or fail to work because of an iOS update or a system fault. "Time
     left today" is an approximate value.
-  - A break given by the parent or a new rule does **not reach the child's phone instantly:** it is applied when Mola
-    is opened on the child's phone or when iOS gives the app a turn in the background (we do not use notifications on
-    children's phones). The app shows whether the command has been applied on the device. Scheduled rules such as
+  - A break given by the parent or a new rule normally reaches the child's phone at once (the phone is woken in the
+    background with a notification token). No internet, iOS background limits or a switched-off phone can delay it; the
+    command is then applied when Mola is opened or when iOS gives the app a turn. The app shows whether the command has been applied on the device. Scheduled rules such as
     school, sleep and the daily limit are stored on the phone and are not affected by this.
   - If Screen Time access on the child's device was not approved with the Apple account of the parent in Family
     Sharing, the access can be turned off in Settings and the app can be deleted. The app says so plainly.

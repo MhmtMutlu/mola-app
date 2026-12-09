@@ -1,6 +1,6 @@
 # Mola Privacy Policy
 
-**Effective date:** 21 November 2026 · **Version:** 1.2
+**Effective date:** 9 December 2026 · **Version:** 1.4
 
 This is a translation provided for convenience. The binding text is the Turkish version:
 https://mola.mm-apps.com/gizlilik/ (Section 14). It has been prepared as the notice required by Article 10 of the
@@ -21,8 +21,8 @@ General Data Protection Regulation (GDPR). The short KVKK notice: https://mola.m
   **cannot read them.**
 - If you use Mola only for yourself (blocking plans, focus and the tile wall), **nothing is sent to our server.**
 - If you set up a family, our server in Türkiye holds only: randomly generated identifiers, encrypted envelopes that
-  live at most 25 hours and, if you turned on notifications on the parent's phone, the notification token Apple
-  generated for that phone. **No notification token is taken from children's phones.**
+  live at most 25 hours and the notification token Apple generated for the phone (on a parent's phone only if you turned
+  on notifications; on a child's phone so that the parent's break and rules arrive at once, without showing the child a notification).
 - **We do not track you,** we do not **sell** your data and we show no ads. The app contains no analytics or
   crash-reporting tool.
 - If there is a problem, write to us in Turkish or English: **destek@mm-apps.com**
@@ -57,7 +57,7 @@ These are **never sent** to our server (the part that goes to family devices tra
 | Information | Explanation |
 | --- | --- |
 | Screen-time usage | Kept on the device by Apple's Screen Time system. Mola only learns, inside the device, that "this much of the daily limit is used"; even Mola cannot learn how long you spent in which app. |
-| App selection | Which apps are limited is chosen in Apple's own picker and stays on the device. The selection consists of Apple-specific tokens that cannot be transferred to another device or to a server. |
+| App selection | Which apps are limited is chosen in Apple's own picker and stays on the device. The selection consists of Apple-specific tokens that cannot be transferred to another device or to a server. In a family, the child's phone tells the parent, encrypted, only **how many** apps, categories and websites are selected; it does not say which ones, and Mola cannot know. |
 | Rules, modes, time requests and their reasons | Stored on the device; sent to family devices end-to-end encrypted only. |
 | The name shown in the family | The name you type during setup. It is visible only on your family's devices and does not have to be your real name. |
 | Your blocking plans, your daily limits, your own focus programs, your focus sessions, your daily focus times, your tile wall and, if you write one, the line about what you keep this time for | On your device only. |
@@ -88,16 +88,18 @@ access log; the IP address and device information in session records are written
 hour at the latest. The address is used in memory, in short-lived counters that limit abuse. Our hosting provider may
 keep network traffic records under its own responsibility, as required by its own legal obligations.
 
-### 3.3 Notifications (optional, on the parent's phone only)
+### 3.3 Notifications and immediate delivery
 
 Notifications are used only on the **parent's phone** and only if you turn them on. Mola first explains on its own
 screen what will happen; if you tap "Turn on notifications", iOS's prompt appears. If you turn them on, your child's
 time request reaches you even while the app is closed. If you do not, Mola keeps working; requests arrive when you
 open the app.
 
-**Notifications are not used on children's phones and no notification token is taken from a child's phone.** A break
-given by the parent or a new rule is applied when Mola is opened on the child's phone or when iOS gives the app a turn
-in the background. Scheduled rules such as school, sleep and the daily limit are stored on the phone and work without
+**On children's phones** Mola passes the notification token the phone receives from Apple to the family server so that a
+break or a new rule from the parent can reach the phone **at once**. The token is only for waking the child's phone; we
+ask the child for no name, e-mail or other contact information, and the token is tied only to the random device number.
+The child's phone needs no notification permission; without it no notification is shown and the phone is only woken in
+the background. When the child leaves the family or is removed, the token is deleted from the server **immediately**. Scheduled rules such as school, sleep and the daily limit are stored on the phone and work without
 internet too.
 
 | | |
@@ -108,9 +110,15 @@ internet too.
 | **Retention** | Until you turn notifications off (the token is deleted from the server when you open the app once after turning them off), leave the family, or Apple reports the token as invalid |
 | **Recipient** | Apple's notification service (Sections 4 and 5) |
 
-The notification contains **no** name, family identifier or message content. Because the server cannot read the
-content, the notification only says "There's an update from your family"; your phone shows the text in its own
-language.
+Because the server cannot read the content, the notification it sends only says "There's an update from your
+family" and, when it fits, carries the **encrypted envelope** from your family (with the random identifiers of the
+envelope and its sender). Neither our server nor Apple can read this envelope; the key exists only on the family's
+devices. The detail you see in the notification (such as "Deniz asks for 15 more minutes") is written by **your own
+phone** after it opens the envelope; no name or request text reaches Apple or our server in readable form. The
+notification contains no family identifier. The sending device tells the server with a single flag when an envelope
+is of a kind that needs no immediate notice (for example an "applied" confirmation); no notification is shown for
+such an envelope, the phone is only woken silently. The list on the notification history screen is kept only on your
+phone and is deleted after 30 days.
 
 ### 3.4 If you write to us
 
@@ -141,7 +149,7 @@ We do not **sell** your data and do not **share** it for advertising. Only these
 | **Güzel Hosting** (GNET İnternet Telekomünikasyon A.Ş., Türkiye) | The server data of Sections 3.2 and 3.3 | The virtual server service our server is located on; the database and server software (open-source Supabase) run on this server, operated by us | Hosting service provider; it operates under its publicly available terms of service, and there is no separate data processing agreement between us |
 | **Güzel Hosting**, business e-mail | E-mails you write to us and our replies | Our support address is hosted on this service | Same |
 | **MailChannels Corporation** (Canada) | The content of the reply we send you and your e-mail address, in transit only | Güzel Hosting's mail relay service | A sub-service of Güzel Hosting; it operates under its own terms |
-| **Apple** (Apple Distribution International Ltd. and its affiliates) | The download of the app from the App Store; if you buy the family subscription, the purchase (Apple takes the payment and we do not see your payment details; the app reads the subscription's status from Apple on your device and does not send it to our server); Screen Time and Family Sharing (these are Apple's system on your device); if you turned on notifications on the parent's phone, that phone's notification token, the app's identifier and a notification without content, from our server; Apple's own crash and usage statistics if you allowed them in iOS settings | App Store, Screen Time, notifications | It operates under its own terms and privacy policy |
+| **Apple** (Apple Distribution International Ltd. and its affiliates) | The download of the app from the App Store; if you buy the family subscription, the purchase (Apple takes the payment and we do not see your payment details; the app reads the subscription's status from Apple on your device and does not send it to our server); Screen Time and Family Sharing (these are Apple's system on your device); if you turned on notifications on the parent's phone, that phone's notification token, the app's identifier and a notification with a general text plus the encrypted envelope Apple cannot read, from our server; Apple's own crash and usage statistics if you allowed them in iOS settings | App Store, Screen Time, notifications | It operates under its own terms and privacy policy |
 | **Competent public authorities and courts** | Only as much as the law requires | Legal obligation | — |
 
 **Third parties' own terms.** Apple provides its services under its own independent terms and privacy policy and
@@ -153,14 +161,16 @@ online terms they offer to everyone when opening an account.
 
 - **Data on the family server stays in Türkiye.** Our server is in Türkiye. We take no separate backups of this data:
   the content is encrypted envelopes that live at most 25 hours.
-- **Apple, notifications (on the parent's phone only and only if you turn them on):** If you turn on notifications,
-  your phone registers itself with Apple and Apple generates the token. When an envelope arrives from your family, our
-  server sends this token, with a notification without content, to Apple's servers outside Türkiye; this happens
-  regularly for as long as notifications stay on. There is no standard contract, undertaking or adequacy decision for
+- **Apple, notifications and immediate delivery (on a parent's phone only if you turn them on; on a child's phone for as long as it is in the family):**
+  The phone registers itself with Apple and Apple generates the token. When an envelope arrives from your family, our
+  server sends this token, with a notification that has a general text and the encrypted envelope Apple cannot read, to Apple's servers outside Türkiye; this happens
+  regularly for as long as notifications stay on (on a child's phone, for as long as it stays in the family). There is no standard contract, undertaking or adequacy decision for
   this sending. Apple operates under its own terms and privacy policy (https://www.apple.com/legal/privacy/).
   **Possible risks:** this information may be processed in a country that may not provide the same protection as in
   Türkiye; access by public authorities there may be subject to different rules. If you do not want this, do not turn
-  notifications on, or turn them off; Mola keeps working. When you open the app once after turning them off, the token
+  notifications on a parent's phone, or turn them off; Mola keeps working. On a child's phone the token is needed for a
+  parent's break and rules to arrive at once; if that is not wanted, the child's phone is removed from the family, the token
+  is deleted and rules apply with a delay. When you open the app once after turning them off, the token
   is deleted from the server and the sending stops.
 - **E-mail:** E-mails you write to us are stored on Güzel Hosting's servers in Türkiye. The replies we send you are
   relayed through MailChannels Corporation (Canada; its servers are in North America); the content of the reply and
@@ -168,8 +178,8 @@ online terms they offer to everyone when opening an account.
   you write to us and we reply to you.
 - **For users in the EEA, the United Kingdom and Switzerland:** Your phone gives your data directly to our server in
   Türkiye and the data is processed there; there is no EU adequacy decision for Türkiye. The GDPR applies to us because
-  we offer this service to you (Art. 3(2)). The only transfer we make is the sending to Apple of the token of a parent's
-  phone that turned on notifications; there are no standard contractual clauses for it, and we regard this sending as
+  we offer this service to you (Art. 3(2)). The only transfer we make is the sending to Apple of notification tokens (of a parent's
+  phone that turned on notifications, and of a child's phone while it is in the family); there are no standard contractual clauses for it, and we regard this sending as
   necessary to provide the feature you turned on (GDPR Art. 49(1)(b)).
 
 ## 6. How long we keep it (summary)
@@ -178,7 +188,7 @@ online terms they offer to everyone when opening an account.
 | --- | --- |
 | Encrypted envelope for a single device | Until taken; at most 25 hours |
 | Encrypted envelope for everyone, and receipt records | At most 25 hours |
-| Device record (random identifiers; on a parent's device, the notification token) | Until you leave the family, are removed from it, or 180 days of silence |
+| Device record (random identifiers and the notification token) | Until you leave the family, are removed from it, or 180 days of silence |
 | Encrypted notice left for a device removed from the family | 180 days |
 | Account that has not joined a family | 2 days |
 | Family record | Until the last device leaves |
@@ -245,7 +255,7 @@ data. We do not ask anyone their age.
   Family Sharing is set up; if it is not, the app shows this plainly.
 - **What is collected from a child's device:** only the random identifiers of Section 3.2 and, at the moment of
   connection, the IP address. We do not ask a child for a name, e-mail, date of birth, location or any other contact
-  information; **no notification token is taken from a child's device.** The name typed during setup is visible only on
+  information; **the only other thing taken is a notification token tied to the random device number, so that a parent's break and rules arrive at once (Section 3.3).** The name typed during setup is visible only on
   the family's devices, our server cannot read it and it does not have to be a real name.
 - **What are these identifiers used for?** Only for the app's internal operation: delivering envelopes between the
   family's devices, verifying that the device belongs to the family and protecting the server against abuse. They are
