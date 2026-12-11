@@ -136,7 +136,7 @@
         "Messages between family devices are encrypted on the devices; our server can't read their content."
       ]
     ],
-    "note": "A break or a new rule from the parent is applied when Mola is opened on the child's phone. Mola works with Apple's Screen Time system. The family feature is opened by a monthly or yearly subscription; a child's phone pays nothing.",
+    "note": "A break or a new rule from the parent is usually applied right away; if the connection is weak, it is applied when Mola is opened on the child's phone. Mola works with Apple's Screen Time system. The family feature is opened by a monthly or yearly subscription, priced by country and shown in the App Store before you buy; a child's phone pays nothing.",
     "alt_parent": "The parent's Family screen: the child's time request and remaining time",
     "alt_child": "The child's Today screen: the time remaining and the rules in effect"
   },
@@ -146,7 +146,7 @@
     "text": "We designed Mola to work without collecting data. When you use it on your own, our server holds no record of you.",
     "points": [
       "We don't ask for an email address, phone number or location; there is no sign-up and no password.",
-      "Your app selection, your plans, your focus history and your tile wall stay on your device; they are not sent to us.",
+      "When you use Mola on your own, your plans, focus history and tile wall stay on your device. In a family, the rules and time requests you agree on travel between family devices end-to-end encrypted; our server cannot read them.",
       "We can't see which apps you use or for how long.",
       "If you use the family feature, our server holds only random identifiers, encrypted messages we can't read and the notification token of a parent who turns on notifications.",
       "No ads, no tracking, no analytics."

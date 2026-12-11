@@ -6,9 +6,9 @@
 
 - Platforms: iPhone (iOS 18 or later) and iPad (iPadOS 18 or later); a focus timer on Apple Watch (watchOS 11 or later)
 - Sign-up: none (no email, no password); the family feature pairs devices with a QR code and asks only for a display name
-- Price: free for your own use; the family feature is a monthly or yearly subscription bought through Apple
+- Price: free for your own use; the family feature is a monthly or yearly subscription bought through Apple; the price and period vary by country and are shown in the App Store and in the app before you buy
 - Ads, tracking, analytics: none
-- Where data lives: Your app selection, your plans, your focus history and your tile wall stay on your device; they are not sent to us.
+- Where data lives: When you use Mola on your own, your plans, focus history and tile wall stay on your device. In a family, the rules and time requests you agree on travel between family devices end-to-end encrypted; our server cannot read them.
 - Languages: Turkish and English, along with German, French, Spanish, Japanese, Korean, Arabic and more.
 - App Store: not released yet
 - Publisher: mm-apps (https://mm-apps.com/), destek@mm-apps.com

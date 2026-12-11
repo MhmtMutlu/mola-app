@@ -146,7 +146,7 @@
     "text": "Abbiamo progettato Mola perché funzioni senza raccogliere dati. Quando la usi per conto tuo, sul nostro server non viene creato alcun dato che ti riguardi.",
     "points": [
       "Non chiediamo indirizzo email, numero di telefono né posizione; non ci sono registrazione né password.",
-      "La scelta delle app, i piani, la cronologia dei focus e la parete di piastrelle restano sul tuo dispositivo; non ci vengono inviati.",
+      "Usata da sola, Mola tiene i piani, la cronologia dei focus e la parete di piastrelle sul tuo dispositivo. Con la funzione Famiglia, le regole e le richieste di tempo concordate viaggiano tra i dispositivi della famiglia cifrate end-to-end; il nostro server non può leggerle.",
       "Non possiamo vedere quali app usi né per quanto tempo.",
       "Se usi la funzione famiglia, il nostro server conserva solo identificativi casuali, messaggi crittografati che non possiamo leggere e il token di notifica del genitore che attiva le notifiche.",
       "Non ci sono pubblicità, tracciamento né strumenti di analisi."

@@ -146,7 +146,7 @@
     "text": "Projetamos o Mola para funcionar sem coletar dados. Quando você o usa sozinho, nenhum registro sobre você é criado no nosso servidor.",
     "points": [
       "Não pedimos e-mail, número de telefone nem localização; não há cadastro nem senha.",
-      "Sua seleção de apps, seus planos, seu histórico de foco e sua parede de azulejos ficam no seu dispositivo; não são enviados para nós.",
+      "Usando sozinho, seus planos, seu histórico de foco e sua parede de azulejos ficam no seu dispositivo. Na função família, as regras e os pedidos de tempo combinados juntos trafegam entre os aparelhos da família criptografados de ponta a ponta; nosso servidor não consegue lê-los.",
       "Não conseguimos ver quais apps você usa nem por quanto tempo.",
       "Se você usa o recurso de família, nosso servidor guarda apenas identificadores aleatórios, mensagens criptografadas que não conseguimos ler e o token de notificação do responsável que ativar as notificações.",
       "Não há anúncios, rastreamento nem ferramentas de análise."

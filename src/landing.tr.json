@@ -136,7 +136,7 @@
         "Aile cihazları arasındaki mesajlar cihazlarda şifrelenir; sunucumuz içeriği okuyamaz."
       ]
     ],
-    "note": "Ebeveynin verdiği mola ya da yeni kural, çocuğun telefonunda Mola açıldığında uygulanır. Mola, Apple'ın Ekran Süresi sistemiyle çalışır. Aile özelliği aylık ya da yıllık abonelikle açılır; çocuğun telefonu ücret ödemez.",
+    "note": "Ebeveynin verdiği mola ya da yeni kural genellikle hemen uygulanır; bağlantı zayıfsa çocuk Mola'yı açtığında uygulanır. Mola, Apple'ın Ekran Süresi sistemiyle çalışır. Aile özelliği aylık ya da yıllık abonelikle açılır; fiyat ülkeye göre değişir ve satın almadan önce App Store'da gösterilir; çocuğun telefonu ücret ödemez.",
     "alt_parent": "Ebeveynin Aile ekranı: çocuğun süre isteği ve kalan süresi",
     "alt_child": "Çocuğun Bugün ekranı: kalan süre ve geçerli kurallar"
   },
@@ -146,7 +146,7 @@
     "text": "Mola'yı veri toplamadan çalışacak biçimde tasarladık. Tek başına kullanırken sunucumuzda sana ait hiçbir kayıt oluşmaz.",
     "points": [
       "E-posta, telefon numarası ya da konum istemeyiz; kayıt ve parola yoktur.",
-      "Uygulama seçimin, planların, odak geçmişin ve çini duvarın cihazında durur; bize gönderilmez.",
+      "Tek başına kullanırken planların, odak geçmişin ve çini duvarın cihazında kalır. Aile özelliğinde birlikte belirlenen kurallar ve süre istekleri aile cihazları arasında uçtan uca şifreli gider; sunucumuz bunları okuyamaz.",
       "Hangi uygulamayı ne kadar kullandığını biz göremeyiz.",
       "Aile özelliğini kullanırsan sunucumuzda yalnızca rastgele kimlikler, okuyamadığımız şifreli mesajlar ve bildirimleri açan ebeveynin bildirim jetonu bulunur.",
       "Reklam, izleme ve analiz aracı yoktur."

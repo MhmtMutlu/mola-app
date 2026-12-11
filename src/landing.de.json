@@ -146,7 +146,7 @@
     "text": "Wir haben Mola so gestaltet, dass es ohne das Sammeln von Daten funktioniert. Wenn du es für dich allein nutzt, entsteht auf unserem Server kein Eintrag zu dir.",
     "points": [
       "Wir fragen weder nach E-Mail-Adresse noch nach Telefonnummer oder Standort; es gibt keine Registrierung und kein Passwort.",
-      "Deine App-Auswahl, deine Pläne, dein Fokusverlauf und deine Kachelwand bleiben auf deinem Gerät; sie werden nicht an uns gesendet.",
+      "Wenn du Mola allein nutzt, bleiben deine Pläne, dein Fokusverlauf und deine Kachelwand auf deinem Gerät. In der Familienfunktion werden gemeinsam festgelegte Regeln und Zeitwünsche nur Ende-zu-Ende verschlüsselt zwischen den Familiengeräten übertragen; unser Server kann sie nicht lesen.",
       "Wir können nicht sehen, welche Apps du nutzt oder wie lange.",
       "Wenn du die Familienfunktion nutzt, liegen auf unserem Server nur zufällige Kennungen, verschlüsselte Nachrichten, die wir nicht lesen können, und das Mitteilungs-Token eines Elternteils, der Mitteilungen aktiviert.",
       "Es gibt keine Werbung, kein Tracking und keine Analyse-Tools."

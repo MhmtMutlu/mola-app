@@ -146,7 +146,7 @@
     "text": "Kami merancang Mola agar bekerja tanpa mengumpulkan data. Saat kamu memakainya sendiri, tidak ada catatan tentangmu yang dibuat di server kami.",
     "points": [
       "Kami tidak meminta alamat email, nomor telepon, atau lokasi; tidak ada pendaftaran dan tidak ada kata sandi.",
-      "Pilihan aplikasi, rencana, riwayat fokus, dan dinding ubinmu tetap di perangkatmu; tidak dikirim kepada kami.",
+      "Jika kamu memakai Mola sendiri, rencana, riwayat fokus, dan dinding ubinmu tetap di perangkatmu. Dalam fitur keluarga, aturan dan permintaan waktu yang disepakati bersama dikirim antar perangkat keluarga dengan enkripsi ujung ke ujung; server kami tidak dapat membacanya.",
       "Kami tidak bisa melihat aplikasi apa yang kamu pakai atau berapa lama.",
       "Jika kamu memakai fitur keluarga, server kami hanya menyimpan ID acak, pesan terenkripsi yang tidak bisa kami baca, dan token notifikasi milik orang tua yang menyalakan notifikasi.",
       "Tidak ada iklan, pelacakan, atau alat analitik."
