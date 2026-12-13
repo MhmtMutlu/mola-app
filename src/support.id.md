@@ -68,6 +68,16 @@ itu.
 Tidak. Data penggunaan tidak pernah keluar dari ponsel anak, dan kami pun tidak bisa melihatnya. Mola bukan alat
 pengawasan; Mola adalah alat yang menerapkan aturan yang dibuat keluarga bersama-sama.
 
+### Ponsel saya hilang atau diganti. Bisakah keluarga saya dipulihkan?
+
+Bisa. Buka Mola di ponsel baru dengan Akun Apple yang sama; jika Rantai Kunci iCloud aktif, **Pulihkan keluargaku** akan muncul.
+Anak-anak dan aturan terbuka, kunci keluarga diganti, dan ponsel lama tidak bisa lagi mengelola keluarga. Jika Rantai Kunci
+iCloud mati, hal ini tidak bisa dilakukan.
+
+### Apa itu kata sandi pemulihan dan di mana digunakan?
+
+Kata sandi ini terdiri dari 25 karakter dan ditampilkan satu kali di layar orang tua saat keluarga dibuat; Mola tidak menyimpannya dan tidak mengirimkannya ke server. Saat orang tua atau Akun Apple tidak bisa dijangkau, memasukkannya di **Pengaturan → Atur ulang dengan kata sandi pemulihan** mengembalikan ponsel itu ke keadaan awal: hubungan dengan keluarga, aturan, dan perlindungan penghapusan app dicabut. Jika hilang, orang tua membuat yang baru di **Pengaturan → Buat kata sandi pemulihan baru**; yang lama tidak berlaku lagi.
+
 ### Ubin saya baru setengah diwarnai. Apakah hilang?
 
 Tidak. Jika kamu menghentikan sesi fokus di tengah jalan, ubinmu tetap setengah jadi dan dilanjutkan dari titik

@@ -69,6 +69,20 @@ bereikt. Daarom verdeelt Mola de daglimiet in acht stappen en laat het de rester
 Nee. Gebruiksgegevens verlaten de telefoon van het kind niet, en ook wij kunnen ze niet zien. Mola is geen middel om
 mee te kijken; het is een hulpmiddel dat de regels toepast die het gezin samen opstelt.
 
+### Ik ben mijn telefoon kwijt of heb een nieuwe. Kan ik mijn gezin terugkrijgen?
+
+Ja. Open Mola op de nieuwe telefoon met hetzelfde Apple Account; als de iCloud-sleutelhanger aanstaat, verschijnt **Herstel mijn gezin**.
+Je kinderen en regels worden geopend, de gezinssleutel wordt vervangen en de oude telefoon kan het gezin niet meer beheren. Staat de iCloud-sleutelhanger
+uit, dan kan dit niet.
+
+### Wat is de herstelcode en waar gebruik ik hem?
+
+Het is een code van 25 tekens die één keer op het scherm van de ouder wordt getoond als het gezin wordt ingesteld; Mola bewaart hem niet en stuurt
+hem niet naar de server. Kun je de ouder of het Apple Account niet bereiken, dan zet je met deze code via **Instellingen → Reset met
+herstelcode** die telefoon terug naar de beginstand: de gezinskoppeling, de regels en de beveiliging tegen het verwijderen van
+apps worden opgeheven. Is hij kwijt, dan maakt de ouder een nieuwe via **Instellingen → Nieuwe herstelcode maken**;
+de oude werkt dan niet meer.
+
 ### Mijn tegel is half beschilderd. Ben ik hem kwijt?
 
 Nee. Als je een focussessie halverwege stopt, blijft je tegel half beschilderd en gaat hij in je volgende sessie

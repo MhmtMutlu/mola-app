@@ -68,6 +68,20 @@ ultrapassados. Por isso, o Mola divide o limite diário em oito etapas e mostra 
 Não. Os dados de uso nunca saem do celular da criança, e nós também não conseguimos vê-los. O Mola não é uma
 ferramenta de vigilância; é uma ferramenta que aplica as regras que a família define junta.
 
+### Perdi ou troquei de celular. Posso recuperar minha família?
+
+Sim. Abra o Mola no celular novo com a mesma Conta Apple; se as Chaves do iCloud estiverem ativadas, aparece **Restaurar minha família**.
+Seus filhos e as regras voltam a aparecer, a chave da família é substituída e o celular antigo não pode mais gerenciar a família. Se as
+Chaves do iCloud estiverem desativadas, isso não é possível.
+
+### O que é o código de recuperação e onde ele é usado?
+
+É um código de 25 caracteres, mostrado uma única vez na tela do responsável quando a família é criada; o Mola não o guarda nem o envia
+ao servidor. Quando não dá para falar com o responsável nem acessar a Conta Apple, digitá-lo em **Ajustes → Redefinir com o código de
+recuperação** faz aquele celular voltar ao estado inicial: o vínculo com a família, as regras e a proteção contra exclusão de apps
+são removidos. Se ele for perdido, o responsável gera um novo em **Ajustes → Gerar novo código de recuperação**;
+o anterior deixa de valer.
+
 ### Meu azulejo ficou pela metade. Ele se perdeu?
 
 Não. Se você parar uma sessão de foco no meio, seu azulejo fica pela metade e continua de onde parou na próxima

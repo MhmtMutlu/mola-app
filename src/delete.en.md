@@ -26,6 +26,17 @@ connects, it removes the family information and rules on its own.
 You can't leave the family on your own, but you can ask to: **Settings → I want to leave the family**. Your request
 goes to your parent; once your parent approves, your phone's record is deleted and the rules are lifted.
 
+## If you can't reach your parent, or the parent's phone is lost
+
+- **On the child's phone:** enter the recovery code the parent saved when the family was created under **Settings →
+  Reset with the recovery code**. The phone goes back to its first launch without internet and without the parent:
+  the family connection, the rules and the protection against deleting apps are removed.
+- **If you're the parent and have a new phone:** open Mola with the same Apple Account; if iCloud Keychain is on, Mola
+  offers **Restore my family**. The family key is replaced when you restore.
+- **If there's no code either:** on the child's phone, turn off Mola's access under **Settings → Screen Time → Apps
+  with Screen Time Access**; the protection against deleting apps is removed with it. If access was approved through
+  Family Sharing, the family organizer does this.
+
 ## If you use Mola only for yourself
 
 There's no record of you on our server. Your focus sessions and tile wall are only on your phone; deleting the app is

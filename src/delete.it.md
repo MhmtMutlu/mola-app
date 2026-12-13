@@ -28,6 +28,17 @@ Non puoi lasciare la famiglia per conto tuo, ma puoi chiederlo: **Impostazioni �
 richiesta arriva al tuo genitore; quando il tuo genitore approva, il record del tuo telefono viene eliminato e le
 regole vengono rimosse.
 
+## Se non riesci a contattare il genitore o il suo telefono è andato perso
+
+- **Sul telefono del figlio:** inserisci il codice di recupero che il genitore ha salvato quando è stata creata la famiglia, in **Impostazioni →
+  Reimposta con il codice**. Il telefono torna alla configurazione iniziale, senza internet e senza il genitore:
+  il collegamento con la famiglia, le regole e la protezione dall’eliminazione delle app vengono rimossi.
+- **Se sei il genitore e hai un telefono nuovo:** apri Mola con lo stesso Apple Account; se il Portachiavi iCloud è attivo, Mola
+  propone **Ripristina la mia famiglia**. Al ripristino la chiave della famiglia viene sostituita.
+- **Se non c’è nemmeno il codice:** sul telefono del figlio, disattiva l’accesso di Mola in **Impostazioni → Tempo di utilizzo → App
+  con accesso a Tempo di utilizzo**; con esso viene rimossa anche la protezione dall’eliminazione delle app. Se l’accesso è stato approvato
+  tramite In famiglia, a farlo è l’organizzatore della famiglia.
+
 ## Se usi Mola solo per te
 
 Sul nostro server non c’è alcun dato che ti riguardi. Le tue sessioni di focus e la parete di piastrelle sono solo sul

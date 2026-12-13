@@ -134,6 +134,10 @@
       [
         "Criptografia de ponta a ponta",
         "As mensagens entre os dispositivos da família são criptografadas nos próprios dispositivos; nosso servidor não consegue ler o conteúdo."
+      ],
+      [
+        "Se um celular for perdido",
+        "O responsável pode restaurar a família em um celular novo com a mesma Conta Apple (Chaves do iCloud). Um código de recuperação, mostrado uma única vez na criação da família, libera o celular da criança quando não há como falar com o responsável."
       ]
     ],
     "note": "Uma pausa ou uma regra nova do responsável é aplicada quando o Mola for aberto no celular da criança. O Mola funciona com o sistema Tempo de Uso da Apple. O recurso de família é liberado com uma assinatura mensal ou anual; o celular do seu filho não paga nada.",

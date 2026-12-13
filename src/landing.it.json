@@ -134,6 +134,10 @@
       [
         "Crittografia end-to-end",
         "I messaggi tra i dispositivi della famiglia vengono crittografati sui dispositivi; il nostro server non può leggerne il contenuto."
+      ],
+      [
+        "Se un telefono va perso",
+        "Un genitore può ripristinare la famiglia su un telefono nuovo con lo stesso Apple Account (Portachiavi iCloud). Un codice di recupero, mostrato una sola volta quando si crea la famiglia, libera il telefono di un figlio se non è possibile raggiungere nessun genitore."
       ]
     ],
     "note": "Una pausa o una nuova regola del genitore viene applicata quando Mola viene aperta sul telefono del figlio. Mola funziona con il sistema Tempo di utilizzo di Apple. La funzione Famiglia si attiva con un abbonamento mensile o annuale; il telefono di tuo figlio non paga nulla.",

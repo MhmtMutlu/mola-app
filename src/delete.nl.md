@@ -28,6 +28,17 @@ Je kunt het gezin niet in je eentje verlaten, maar je kunt er wel om vragen: **I
 verlaten**. Je verzoek gaat naar je ouder; zodra je ouder het goedkeurt, wordt de registratie van je telefoon
 verwijderd en vervallen de regels.
 
+## Als je je ouder niet kunt bereiken, of de telefoon van de ouder kwijt is
+
+- **Op de telefoon van het kind:** voer de herstelcode in die de ouder bij het instellen van het gezin heeft bewaard, via **Instellingen →
+  Reset met herstelcode**. De telefoon gaat terug naar de beginstand, zonder internet en zonder de ouder:
+  de gezinskoppeling, de regels en de beveiliging tegen het verwijderen van apps worden opgeheven.
+- **Als je de ouder bent en een nieuwe telefoon hebt:** open Mola met hetzelfde Apple Account; als de iCloud-sleutelhanger aanstaat, biedt Mola
+  **Herstel mijn gezin** aan. De gezinssleutel wordt bij het herstellen vervangen.
+- **Als er ook geen code is:** zet op de telefoon van het kind de toegang van Mola uit onder **Instellingen → Schermtijd → Apps
+  met toegang tot Schermtijd**; daarmee vervalt ook de beveiliging tegen het verwijderen van apps. Is de toegang goedgekeurd via
+  Delen met gezin, dan doet de gezinsorganisator dit.
+
 ## Als je Mola alleen voor jezelf gebruikt
 
 Op onze server staat niets over jou. Je focussessies en je tegelmuur staan alleen op je telefoon; de app verwijderen

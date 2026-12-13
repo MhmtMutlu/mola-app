@@ -70,6 +70,20 @@ an.
 Nein. Nutzungsdaten verlassen das Telefon des Kindes nie, und auch wir können sie nicht sehen. Mola ist kein
 Überwachungswerkzeug; es ist ein Werkzeug, das die Regeln anwendet, die die Familie gemeinsam festlegt.
 
+### Ich habe mein Telefon verloren oder gewechselt. Bekomme ich meine Familie zurück?
+
+Ja. Öffne Mola auf dem neuen Telefon mit demselben Apple-Account; ist der iCloud-Schlüsselbund aktiviert, erscheint **Familie wiederherstellen**.
+Deine Kinder und Regeln werden geöffnet, der Familienschlüssel wird ersetzt und das alte Telefon kann die Familie nicht mehr verwalten. Ist der iCloud-
+Schlüsselbund ausgeschaltet, ist das nicht möglich.
+
+### Was ist das Wiederherstellungspasswort und wofür wird es verwendet?
+
+Es ist ein Code mit 25 Zeichen, der einmal auf dem Bildschirm der Eltern angezeigt wird, wenn die Familie eingerichtet wird; Mola speichert ihn nicht und sendet
+ihn nicht an den Server. Wenn du die Eltern oder den Apple-Account nicht erreichst, versetzt die Eingabe unter **Einstellungen → Mit Wiederherstellungspasswort
+zurücksetzen** dieses Telefon in den Zustand beim ersten Öffnen zurück: die Familienverbindung, die Regeln und der Schutz vor dem Löschen
+von Apps werden aufgehoben. Geht er verloren, erstellen die Eltern mit **Einstellungen → Neues Wiederherstellungspasswort erstellen** einen neuen;
+der alte funktioniert dann nicht mehr.
+
 ### Meine Kachel ist halb bemalt. Ist sie verloren?
 
 Nein. Wenn du eine Fokussitzung mittendrin beendest, bleibt deine Kachel halb bemalt und wird in deiner nächsten

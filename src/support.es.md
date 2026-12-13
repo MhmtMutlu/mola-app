@@ -70,6 +70,20 @@ Por eso Mola divide el límite diario en ocho tramos y muestra el tiempo restant
 No. Los datos de uso nunca salen del teléfono del hijo o la hija, y nosotros tampoco podemos verlos. Mola no es una
 herramienta de vigilancia; es una herramienta que aplica las reglas que la familia acuerda en común.
 
+### Perdí o cambié mi teléfono. ¿Puedo recuperar mi familia?
+
+Sí. Abre Mola en el teléfono nuevo con la misma cuenta de Apple; si el Llavero de iCloud está activado, aparece **Restaurar mi familia**.
+Tus hijos y las reglas se abren, la clave de la familia se renueva y el teléfono anterior ya no puede administrar la familia. Si el
+Llavero de iCloud está desactivado, no es posible.
+
+### ¿Qué es la contraseña de recuperación y dónde se usa?
+
+Es un código de 25 caracteres que se muestra una sola vez en la pantalla del padre o la madre al crear la familia; Mola no lo guarda ni
+lo envía al servidor. Cuando no puedes comunicarte con el padre o la madre ni acceder a la cuenta de Apple, ingresarlo en **Configuración → Restablecer con
+contraseña** devuelve ese teléfono a su estado inicial: se quitan la conexión familiar, las reglas y la protección contra la
+eliminación de apps. Si se pierde, el padre o la madre crea una nueva con **Configuración → Crear nueva contraseña de recuperación**;
+la anterior deja de funcionar.
+
 ### Mi azulejo está a medio pintar. ¿Se ha perdido?
 
 No. Si dejas una sesión de enfoque a medias, tu azulejo queda a medio pintar y sigue desde donde quedó en tu

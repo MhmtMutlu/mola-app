@@ -70,6 +70,20 @@ soglie. Per questo Mola divide il limite giornaliero in otto passi e mostra il t
 No. I dati di utilizzo non lasciano mai il telefono del figlio e non possiamo vederli nemmeno noi. Mola non è uno
 strumento di sorveglianza; è uno strumento che applica le regole che la famiglia stabilisce insieme.
 
+### Ho perso o cambiato telefono. Posso riavere la mia famiglia?
+
+Sì. Apri Mola sul telefono nuovo con lo stesso Apple Account; se il Portachiavi iCloud è attivo, compare **Ripristina la mia famiglia**.
+I tuoi figli e le regole si aprono, la chiave della famiglia viene sostituita e il vecchio telefono non può più gestire la famiglia. Se il Portachiavi
+iCloud è disattivato, non è possibile.
+
+### Che cos’è il codice di recupero e dove si usa?
+
+È un codice di 25 caratteri mostrato una sola volta sullo schermo del genitore quando si crea la famiglia; Mola non lo conserva e non lo invia
+al server. Quando non riesci a contattare il genitore o l’Apple Account, inserirlo in **Impostazioni → Reimposta con il
+codice** riporta quel telefono alla configurazione iniziale: il collegamento con la famiglia, le regole e la protezione dall’eliminazione
+delle app vengono rimossi. Se è andato perso, il genitore ne crea uno nuovo con **Impostazioni → Crea un nuovo codice di recupero**;
+quello vecchio smette di funzionare.
+
 ### La mia piastrella è dipinta a metà. È andata persa?
 
 No. Se interrompi una sessione di focus a metà, la tua piastrella resta dipinta a metà e riprende da dove era rimasta

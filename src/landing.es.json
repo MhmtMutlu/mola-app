@@ -134,6 +134,10 @@
       [
         "Cifrado de extremo a extremo",
         "Los mensajes entre los dispositivos de la familia se cifran en los propios dispositivos; nuestro servidor no puede leer su contenido."
+      ],
+      [
+        "Si se pierde un teléfono",
+        "Un padre o una madre puede restaurar la familia en un teléfono nuevo con la misma cuenta de Apple (Llavero de iCloud). Una contraseña de recuperación, que se muestra una sola vez al crear la familia, libera el teléfono de un hijo o hija si no es posible comunicarse con ningún padre o madre."
       ]
     ],
     "note": "Un descanso o una regla nueva de la madre o el padre se aplica cuando se abre Mola en el teléfono del hijo o la hija. Mola funciona con el sistema Tiempo de uso de Apple. La función de familia se abre con una suscripción mensual o anual; el teléfono de tu hijo no paga nada.",

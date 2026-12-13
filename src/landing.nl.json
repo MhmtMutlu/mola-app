@@ -134,6 +134,10 @@
       [
         "End-to-end versleuteld",
         "Berichten tussen de apparaten van het gezin worden op de apparaten versleuteld; onze server kan de inhoud niet lezen."
+      ],
+      [
+        "Als een telefoon kwijt is",
+        "Een ouder kan het gezin op een nieuwe telefoon herstellen met hetzelfde Apple Account (iCloud-sleutelhanger). Een herstelcode, één keer getoond bij het instellen van het gezin, maakt de telefoon van een kind vrij als er geen ouder te bereiken is."
       ]
     ],
     "note": "Een pauze of een nieuwe regel van de ouder wordt toegepast zodra Mola op de telefoon van het kind wordt geopend. Mola werkt met Schermtijd van Apple. De gezinsfunctie open je met een maand- of jaarabonnement; de telefoon van je kind betaalt niets.",

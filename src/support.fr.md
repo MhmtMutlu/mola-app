@@ -73,6 +73,20 @@ selon ces paliers.
 Non. Les données d’utilisation ne quittent jamais le téléphone de l’enfant, et nous ne pouvons pas les voir non plus.
 Mola n’est pas un outil de surveillance ; c’est un outil qui applique les règles que la famille fixe ensemble.
 
+### J’ai perdu ou changé mon téléphone. Puis-je retrouver ma famille ?
+
+Oui. Ouvre Mola sur le nouveau téléphone avec le même compte Apple ; si le Trousseau iCloud est activé, **Restaurer ma famille** apparaît.
+Tes enfants et tes règles s’ouvrent, la clé de la famille est remplacée et l’ancien téléphone ne peut plus gérer la famille. Si le Trousseau
+iCloud est désactivé, ce n’est pas possible.
+
+### Qu’est-ce que le code de récupération et à quoi sert-il ?
+
+C’est un code de 25 caractères affiché une seule fois sur l’écran du parent à la création de la famille ; Mola ne le conserve pas et ne l’envoie
+pas au serveur. Quand tu ne peux joindre ni le parent ni le compte Apple, le saisir dans **Réglages → Réinitialiser avec le
+code** ramène ce téléphone à son état initial : le lien avec la famille, les règles et la protection contre la suppression
+d’apps sont levés. S’il est perdu, le parent en crée un nouveau avec **Réglages → Créer un nouveau code de récupération** ;
+l’ancien cesse de fonctionner.
+
 ### Mon carreau est à moitié peint. Est-il perdu ?
 
 Non. Si tu arrêtes une session de concentration en cours de route, ton carreau reste à moitié peint et reprend là où

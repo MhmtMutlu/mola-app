@@ -134,6 +134,10 @@
       [
         "Terenkripsi end-to-end",
         "Pesan antarperangkat keluarga dienkripsi di perangkat; server kami tidak bisa membaca isinya."
+      ],
+      [
+        "Jika ponsel hilang",
+        "Orang tua bisa memulihkan keluarga di ponsel baru dengan Akun Apple yang sama (Rantai Kunci iCloud). Kata sandi pemulihan, yang ditampilkan satu kali saat keluarga dibuat, melepaskan ponsel anak jika orang tua tidak bisa dihubungi."
       ]
     ],
     "note": "Istirahat atau aturan baru dari orang tua diterapkan saat Mola dibuka di ponsel anak. Mola bekerja dengan sistem Durasi Layar Apple. Fitur keluarga dibuka dengan langganan bulanan atau tahunan; ponsel anak tidak membayar apa pun.",

@@ -1,6 +1,6 @@
 # Mola Gizlilik Politikası
 
-**Yürürlük tarihi:** 9 Aralık 2026 · **Sürüm:** 1.4
+**Yürürlük tarihi:** 13 Aralık 2026 · **Sürüm:** 1.5
 
 Bu metin, KVKK (6698 sayılı Kişisel Verilerin Korunması Kanunu) madde 10 uyarınca aydınlatma metni ve AB Genel Veri
 Koruma Tüzüğü (GDPR) madde 13 uyarınca bilgilendirme olarak hazırlanmıştır. Kısa KVKK aydınlatma metni:
@@ -57,7 +57,8 @@ Bunlar sunucumuza **hiç gönderilmez** (aile cihazlarına giden kısım Bölüm
 | Kurallar, modlar, süre istekleri ve nedenleri | Cihazda saklanır; aile cihazlarına yalnız uçtan uca şifreli gider. |
 | Aile içinde görünen ad | Kurulumda yazdığın ad. Yalnız ailenizin cihazlarında görünür; gerçek adın olmak zorunda değildir. |
 | Engelleme planların, günlük sınırların, kendi odak programların, odak oturumların, günlük odak sürelerin, çini duvarın ve istersen yazdığın "bu zamanı neye ayırıyorum" cümlesi | Yalnız cihazında. |
-| Şifreleme anahtarları | Cihazın anahtar zincirinde; yalnız bu cihazda. Aile anahtarı ebeveynin ekranındaki QR kodla çocuğun kamerasına geçer, sunucuya hiç gitmez. |
+| Şifreleme anahtarları | Cihazın anahtar zincirinde; yalnız bu cihazda. Aile anahtarı ebeveynin ekranındaki QR kodla çocuğun kamerasına geçer, sunucuya hiç gitmez. **Ebeveyn cihazı ek olarak** kimliğini, aile anahtarlarını, çocukların adlarını ve kurallarını kendi iCloud Anahtar Zinciri'ne yazar; bu, telefonunu değiştirdiğinde ailenin yeni telefonda açılması içindir. Kayıt Apple'ın uçtan uca şifrelediği, senin Apple Hesabına bağlı alandadır; biz ona erişemeyiz ve sunucumuza gelmez. iCloud Anahtar Zinciri kapalıysa yazılmaz. Çocuk cihazı böyle bir kayıt yazmaz. |
+| Kurtarma parolası | Aile kurulurken ebeveynin ekranında bir kez gösterilir; Mola onu saklamaz ve sunucuya göndermez. Cihazlarda yalnız parolanın kendisine geri dönüştürülemeyen bir doğrulayıcı (tuzlu özet) durur; çocuk cihazlarına ebeveynden şifreli zarfla gelir. Parola, ebeveyne ulaşılamadığında telefonu sıfırlamak içindir. |
 
 Uygulamayı silersen bu bilgiler cihazından silinir. iCloud yedeğin açıksa uygulama verileri Apple'ın yedekleme
 kurallarına göre yedeğine girebilir; bunu iOS Ayarları'ndan yönetirsin.
@@ -196,6 +197,15 @@ Silme uygulamanın içinden yapılır:
   siler.
 - **Çocuk cihazı:** Çocuk, anlaşmadan tek başına çıkamaz; ama isteyebilir: Ayarlar → **Aileden ayrılmak istiyorum**
   ebeveyne bir istek gönderir, ebeveyn onaylayınca yukarıdaki silme yapılır.
+- **Ebeveyne ulaşılamıyorsa (kurtarma parolası):** Aile kurulurken ebeveynin ekranında bir kez gösterilen kurtarma
+  parolası, Ayarlar → **Kurtarma parolasıyla sıfırla** ekranında girilirse o telefon, internet ve ebeveyn olmadan,
+  ilk açılışına döner: aile bağlantısı, kurallar, uygulama silme koruması, planlar ve sınırlar silinir. Ebeveynin
+  telefonunda girilirse aile dağıtılır ve çocukların telefonları serbest kalır. Parola cihazlarda saklanmaz; yalnız
+  ondan geri dönüştürülemeyen bir doğrulayıcı durur (bkz. Bölüm 3). Sunucudaki kayıtlar, cihaz bağlandığında yukarıdaki
+  gibi silinir.
+- **Telefonunu değiştiren ebeveyn:** Aynı Apple Hesabıyla yeni telefonda açınca, iCloud Anahtar Zinciri açıksa aile
+  geri yüklenir ve aile anahtarı yenilenir; bu kayıt yalnız senin iCloud'undadır, bize gelmez. Ailenden ayrılınca ya da
+  sıfırlayınca bu kayıt da silinir.
 - **Yalnız kendin için kullanıyorsan** sunucumuzda bir kaydın yoktur. Uygulamayı silmen yeterlidir.
 
 Uygulamaya ulaşamıyorsan bize yazabilirsin (Bölüm 9). Ayrıntılı adımlar: https://mola.mm-apps.com/hesap-silme/
@@ -264,7 +274,7 @@ Mola bir aile uygulamasıdır ve çocukların cihazlarında çalışmak üzere t
   yeni anahtar her cihaza yalnız o cihazın açabileceği biçimde iletilir.
 - Sunucuyla bağlantı TLS ile şifrelidir. Sunucudaki tablolara uygulamalar doğrudan erişemez; her işlem sunucudaki
   denetimli işlevlerden geçer.
-- Anahtarlar cihazın anahtar zincirinde, yalnız o cihazda durur.
+- Anahtarlar cihazın anahtar zincirinde durur; ebeveyn cihazının aile kaydı ayrıca Apple'ın uçtan uca şifrelediği iCloud Anahtar Zinciri'ne yazılır (bkz. yukarıda). Çocuk cihazlarının anahtarları yalnız o cihazda kalır.
 - Hiçbir sistem tam güvenli değildir. Bir veri ihlali olursa yasanın gerektirdiği makamlara ve, gerekiyorsa, sana
   bildiririz. Sunucudaki verinin doğası gereği (rastgele kimlikler ve okunamayan zarflar) bir ihlalde aile içeriğiniz
   açığa çıkmaz.

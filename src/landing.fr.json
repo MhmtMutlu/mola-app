@@ -134,6 +134,10 @@
       [
         "Chiffré de bout en bout",
         "Les messages entre les appareils de la famille sont chiffrés sur les appareils ; notre serveur ne peut pas en lire le contenu."
+      ],
+      [
+        "Si un téléphone est perdu",
+        "Un parent peut restaurer la famille sur un nouveau téléphone avec le même compte Apple (Trousseau iCloud). Un code de récupération, affiché une seule fois à la création de la famille, libère le téléphone d’un enfant si aucun parent n’est joignable."
       ]
     ],
     "note": "Une pause ou une nouvelle règle lancée par le parent s’applique à l’ouverture de Mola sur le téléphone de l’enfant. Mola fonctionne avec le système Temps d’écran d’Apple. La fonction Famille s’ouvre avec un abonnement mensuel ou annuel ; le téléphone de ton enfant ne paie rien.",

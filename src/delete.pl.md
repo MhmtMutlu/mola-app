@@ -27,6 +27,17 @@ Nie możesz samodzielnie opuścić rodziny, ale możesz o to poprosić: **Ustawi
 trafia do twojego rodzica; gdy rodzic ją zatwierdzi, wpis twojego telefonu zostaje usunięty, a zasady przestają
 obowiązywać.
 
+## Jeśli nie możesz skontaktować się z rodzicem lub jego telefon zaginął
+
+- **Na telefonie dziecka:** wpisz hasło odzyskiwania, które rodzic zapisał przy tworzeniu rodziny, w **Ustawienia →
+  Zresetuj hasłem odzyskiwania**. Telefon wraca do stanu z pierwszego uruchomienia, bez internetu i bez rodzica:
+  połączenie z rodziną, zasady i ochrona przed usuwaniem aplikacji zostają usunięte.
+- **Jeśli jesteś rodzicem i masz nowy telefon:** otwórz Mola z tym samym kontem Apple; jeśli Pęk kluczy iCloud jest włączony,
+  Mola proponuje **Przywróć rodzinę**. Przy przywracaniu klucz rodziny zostaje wymieniony.
+- **Jeśli nie ma też hasła:** na telefonie dziecka wyłącz dostęp aplikacji Mola w **Ustawienia → Czas przed ekranem →
+  Aplikacje z dostępem do Czasu przed ekranem**; razem z nim znika ochrona przed usuwaniem aplikacji. Jeśli dostęp został
+  zatwierdzony przez Chmurę rodzinną, robi to organizator rodziny.
+
 ## Jeśli korzystasz z aplikacji Mola tylko dla siebie
 
 Na naszym serwerze nie ma żadnego wpisu o tobie. Twoje sesje skupienia i ściana kafli są tylko na twoim telefonie;

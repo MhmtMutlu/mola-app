@@ -30,6 +30,17 @@ Tu ne peux pas quitter la famille de toi-même, mais tu peux le demander : **Ré
 Ta demande est envoyée à ton parent ; une fois qu’il l’a approuvée, l’enregistrement de ton téléphone est supprimé et
 les règles sont levées.
 
+## Si tu ne peux pas joindre ton parent, ou si son téléphone est perdu
+
+- **Sur le téléphone de l’enfant :** saisis le code de récupération que le parent a enregistré à la création de la famille, dans **Réglages →
+  Réinitialiser avec le code**. Le téléphone revient à son état initial, sans internet et sans le parent :
+  le lien avec la famille, les règles et la protection contre la suppression d’apps sont levés.
+- **Si tu es le parent et que tu as un nouveau téléphone :** ouvre Mola avec le même compte Apple ; si le Trousseau iCloud est activé, Mola
+  propose **Restaurer ma famille**. La clé de la famille est remplacée à la restauration.
+- **S’il n’y a pas non plus de code :** sur le téléphone de l’enfant, retire l’accès de Mola dans **Réglages → Temps d’écran → Apps
+  ayant accès à Temps d’écran** ; la protection contre la suppression d’apps est levée avec. Si l’accès a été approuvé via
+  le Partage familial, c’est l’organisateur de la famille qui s’en charge.
+
 ## Si tu utilises Mola seulement pour toi
 
 Rien n’est enregistré à ton sujet sur notre serveur. Tes sessions de concentration et ton mur de carreaux ne sont que

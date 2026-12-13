@@ -65,6 +65,19 @@ Mola bu yüzden günlük sınırı sekiz adıma böler ve kalan süreyi bu adım
 Hayır. Kullanım verisi çocuğun telefonundan çıkmaz; biz de göremeyiz. Mola bir gözetim aracı değil, ailenin birlikte
 koyduğu kuralları uygulayan bir araçtır.
 
+### Telefonumu kaybettim ya da değiştirdim. Ailemi geri alabilir miyim?
+
+Evet. Yeni telefonda Mola'yı aynı Apple Hesabıyla aç; iCloud Anahtar Zinciri açıksa **Ailemi geri yükle** çıkar. Çocukların
+ve kuralların açılır, aile anahtarı yenilenir ve eski telefon artık aileyi yönetemez. iCloud Anahtar Zinciri kapalıysa
+bu yol yoktur.
+
+### Kurtarma parolası nedir, nerede kullanılır?
+
+Aile kurulurken ebeveynin ekranında bir kez gösterilen 25 karakterlik koddur; Mola onu saklamaz ve sunucuya göndermez.
+Ebeveynine ya da Apple Hesabına ulaşamadığında, **Ayarlar → Kurtarma parolasıyla sıfırla**'ya girilince o telefon ilk
+açılışına döner: aile bağlantısı, kurallar ve uygulama silme koruması kalkar. Kaybettiysen ebeveyn **Ayarlar → Yeni
+kurtarma parolası oluştur** ile yenisini üretir; eskisi geçersiz olur.
+
 ### Çinim yarım kaldı, kayboldu mu?
 
 Hayır. Odak oturumunu yarıda bırakırsan çinin yarım kalır ve bir sonraki oturumda kaldığı yerden boyanmaya devam eder.

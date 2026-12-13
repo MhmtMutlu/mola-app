@@ -134,6 +134,10 @@
       [
         "Ende-zu-Ende-verschlüsselt",
         "Nachrichten zwischen den Geräten der Familie werden auf den Geräten verschlüsselt; unser Server kann ihren Inhalt nicht lesen."
+      ],
+      [
+        "Wenn ein Telefon verloren geht",
+        "Ein Elternteil kann die Familie auf einem neuen Telefon mit demselben Apple-Account wiederherstellen (iCloud-Schlüsselbund). Ein Wiederherstellungspasswort, das bei der Einrichtung der Familie einmal angezeigt wird, gibt das Telefon eines Kindes frei, wenn kein Elternteil erreichbar ist."
       ]
     ],
     "note": "Eine Pause oder eine neue Regel der Eltern wird angewendet, sobald Mola auf dem Telefon des Kindes geöffnet wird. Mola arbeitet mit der Bildschirmzeit von Apple. Die Familienfunktion gibt es im Monats- oder Jahresabo; das Handy deines Kindes zahlt nichts.",

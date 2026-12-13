@@ -1,6 +1,6 @@
 # Mola Privacy Policy
 
-**Effective date:** 9 December 2026 · **Version:** 1.4
+**Effective date:** 13 December 2026 · **Version:** 1.5
 
 This is a translation provided for convenience. The binding text is the Turkish version:
 https://mola.mm-apps.com/gizlilik/ (Section 14). It has been prepared as the notice required by Article 10 of the
@@ -61,7 +61,8 @@ These are **never sent** to our server (the part that goes to family devices tra
 | Rules, modes, time requests and their reasons | Stored on the device; sent to family devices end-to-end encrypted only. |
 | The name shown in the family | The name you type during setup. It is visible only on your family's devices and does not have to be your real name. |
 | Your blocking plans, your daily limits, your own focus programs, your focus sessions, your daily focus times, your tile wall and, if you write one, the line about what you keep this time for | On your device only. |
-| Encryption keys | In the device's keychain, on this device only. The family key passes from the parent's screen to the child's camera by QR code and never reaches the server. |
+| Encryption keys | In the device's keychain, on this device only. The family key passes from the parent's screen to the child's camera by QR code and never reaches the server. **A parent's device additionally** writes its identity, the family keys, the children's names and the rules to your own iCloud Keychain, so the family opens on a new phone when you replace yours. That record sits in Apple's end-to-end encrypted storage tied to your Apple Account; we cannot access it and it does not reach our server. It is not written if iCloud Keychain is off. A child's device writes no such record. |
+| Recovery code | Shown once on the parent's screen when the family is created; Mola does not store it or send it to the server. Devices hold only a verifier (a salted hash) from which the code cannot be recovered; it reaches children's devices from the parent in a sealed envelope. The code is for resetting a phone when the parent cannot be reached. |
 
 Deleting the app deletes this information from your device. If iCloud Backup is on, app data may be included in your
 backup under Apple's backup rules; you manage that in iOS Settings.
@@ -207,6 +208,15 @@ Deletion is done inside the app:
   deletes the family information and the rules itself.
 - **Child's device:** A child cannot step out of the agreement alone, but can ask to: Settings → **I want to leave the
   family** sends a request to the parent, and when the parent approves, the deletion above is carried out.
+- **When the parent cannot be reached (recovery code):** The recovery code shown once on the parent's screen when the
+  family is created, entered under Settings → **Reset with the recovery code**, returns that phone to its first
+  launch without internet and without the parent: the family connection, rules, the protection against deleting
+  apps, plans and limits are deleted. Entered on the parent's phone, it dissolves the family and frees the children's
+  phones. The code is not stored on devices; only a verifier from which it cannot be recovered is (see Section 3). The
+  records on the server are deleted as above when the device connects.
+- **A parent who changes phones:** Opening Mola on a new phone with the same Apple Account restores the family if
+  iCloud Keychain is on, and the family key is replaced; that record sits only in your iCloud and does not reach us.
+  It is deleted when you leave the family or reset.
 - **If you use Mola only for yourself,** there is no record of you on our server. Deleting the app is enough.
 
 If you cannot reach the app, you can write to us (Section 9). Detailed steps:
@@ -279,7 +289,7 @@ data. We do not ask anyone their age.
   30 days at the latest; the new key is delivered to each device in a form only that device can open.
 - The connection to the server is encrypted with TLS. Apps cannot access the server's tables directly; every operation
   goes through controlled functions on the server.
-- Keys stay in the device's keychain, on that device only.
+- Keys stay in the device's keychain; a parent device's family record is additionally written to Apple's end-to-end encrypted iCloud Keychain (see above). A child device's keys stay on that device only.
 - No system is fully secure. If a data breach occurs, we will notify the authorities the law requires and, where
   necessary, you. By the nature of the data on the server (random identifiers and unreadable envelopes), a breach does
   not expose your family's content.

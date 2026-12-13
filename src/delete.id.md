@@ -27,6 +27,17 @@ Kamu tidak bisa keluar dari keluarga sendiri, tetapi kamu bisa memintanya: **Pen
 keluarga**. Permintaanmu dikirim ke orang tuamu; setelah orang tuamu menyetujui, catatan ponselmu dihapus dan
 aturannya dicabut.
 
+## Jika kamu tidak bisa menghubungi orang tuamu, atau ponsel orang tua hilang
+
+- **Di ponsel anak:** masukkan kata sandi pemulihan yang disimpan orang tua saat keluarga dibuat, di **Pengaturan →
+  Atur ulang dengan kata sandi pemulihan**. Ponsel kembali ke keadaan awal tanpa internet dan tanpa orang tua:
+  hubungan dengan keluarga, aturan, dan perlindungan penghapusan app dicabut.
+- **Jika kamu orang tua dan punya ponsel baru:** buka Mola dengan Akun Apple yang sama; jika Rantai Kunci iCloud aktif, Mola
+  menawarkan **Pulihkan keluargaku**. Kunci keluarga diganti saat kamu memulihkan.
+- **Jika kode juga tidak ada:** di ponsel anak, matikan akses Mola di **Pengaturan → Durasi Layar → App dengan Akses
+  Durasi Layar**; perlindungan penghapusan app ikut dicabut. Jika akses disetujui melalui Keluarga Berbagi,
+  pengelola keluarga yang melakukannya.
+
 ## Jika kamu memakai Mola hanya untuk dirimu sendiri
 
 Tidak ada catatan tentangmu di server kami. Sesi fokus dan dinding ubinmu hanya ada di ponselmu; menghapus

@@ -66,6 +66,20 @@ why Mola divides the daily limit into eight steps and shows the time left in tho
 No. Usage data never leaves the child's phone, and we can't see it either. Mola isn't a surveillance tool; it's a
 tool that applies the rules the family sets together.
 
+### I lost or replaced my phone. Can I get my family back?
+
+Yes. Open Mola on the new phone with the same Apple Account; if iCloud Keychain is on, **Restore my family** appears.
+Your children and rules open, the family key is replaced and the old phone can no longer manage the family. If iCloud
+Keychain is off, this isn't possible.
+
+### What is the recovery code and where is it used?
+
+It's a 25-character code shown once on the parent's screen when the family is created; Mola doesn't store it or send
+it to the server. When you can't reach the parent or the Apple Account, entering it under **Settings → Reset with the
+recovery code** returns that phone to its first launch: the family connection, the rules and the protection against
+deleting apps are removed. If it's lost, the parent creates a new one with **Settings → Create a new recovery code**;
+the old one stops working.
+
 ### My tile is half-painted. Is it lost?
 
 No. If you stop a focus session partway through, your tile stays half-painted and picks up where it left off in

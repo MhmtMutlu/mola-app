@@ -27,6 +27,17 @@ sabendo disso na próxima vez que se conectar e apaga sozinho as informações d
 Você não pode sair da família por conta própria, mas pode pedir: **Ajustes → Quero sair da família**. Seu pedido vai
 para seu responsável; quando ele aprovar, o registro do seu celular é apagado e as regras deixam de valer.
 
+## Se você não consegue falar com seu responsável ou o celular dele foi perdido
+
+- **No celular da criança:** digite o código de recuperação que o responsável guardou ao criar a família, em **Ajustes →
+  Redefinir com o código de recuperação**. O celular volta ao estado inicial, sem internet e sem o responsável:
+  o vínculo com a família, as regras e a proteção contra exclusão de apps são removidos.
+- **Se você é o responsável e tem um celular novo:** abra o Mola com a mesma Conta Apple; se as Chaves do iCloud
+  estiverem ativadas, o Mola oferece **Restaurar minha família**. A chave da família é substituída na restauração.
+- **Se também não há código:** no celular da criança, desative o acesso do Mola em **Ajustes → Tempo de Uso → Apps
+  com Acesso ao Tempo de Uso**; a proteção contra exclusão de apps é removida junto. Se o acesso foi aprovado pelo
+  Compartilhamento Familiar, quem faz isso é o organizador da família.
+
 ## Se você usa o Mola só para você
 
 Não há nenhum registro seu no nosso servidor. Suas sessões de foco e sua parede de azulejos ficam só no seu celular;

@@ -29,6 +29,17 @@ Du kannst die Familie nicht allein verlassen, aber du kannst darum bitten: **Ein
 verlassen**. Deine Anfrage geht an deine Eltern; sobald sie zustimmen, wird der Eintrag deines Telefons gelöscht und
 die Regeln werden aufgehoben.
 
+## Wenn du deine Eltern nicht erreichst oder das Telefon der Eltern verloren ist
+
+- **Auf dem Telefon des Kindes:** Gib das Wiederherstellungspasswort ein, das die Eltern bei der Einrichtung der Familie gesichert haben, unter **Einstellungen →
+  Mit Wiederherstellungspasswort zurücksetzen**. Das Telefon kehrt ohne Internet und ohne die Eltern in den Zustand beim ersten Öffnen zurück:
+  die Familienverbindung, die Regeln und der Schutz vor dem Löschen von Apps werden aufgehoben.
+- **Wenn du ein Elternteil bist und ein neues Telefon hast:** Öffne Mola mit demselben Apple-Account; ist der iCloud-Schlüsselbund aktiviert, bietet Mola
+  **Familie wiederherstellen** an. Beim Wiederherstellen wird der Familienschlüssel ersetzt.
+- **Wenn es auch kein Passwort gibt:** Schalte auf dem Telefon des Kindes den Zugriff von Mola unter **Einstellungen → Bildschirmzeit → Apps
+  mit Zugriff auf Bildschirmzeit** aus; damit wird auch der Schutz vor dem Löschen von Apps aufgehoben. Wurde der Zugriff über
+  die Familienfreigabe erteilt, erledigt das der Organisator der Familie.
+
 ## Wenn du Mola nur für dich nutzt
 
 Auf unserem Server gibt es keinen Eintrag zu dir. Deine Fokussitzungen und deine Kachelwand sind nur auf deinem

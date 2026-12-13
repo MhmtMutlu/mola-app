@@ -134,6 +134,10 @@
       [
         "Uçtan uca şifreli",
         "Aile cihazları arasındaki mesajlar cihazlarda şifrelenir; sunucumuz içeriği okuyamaz."
+      ],
+      [
+        "Telefon kaybolursa",
+        "Ebeveyn, aynı Apple Hesabıyla yeni telefonda aileyi geri yükleyebilir (iCloud Anahtar Zinciri). Aile kurulurken bir kez gösterilen kurtarma parolası ise ebeveyne ulaşılamadığında çocuğun telefonunu serbest bırakır."
       ]
     ],
     "note": "Ebeveynin verdiği mola ya da yeni kural genellikle hemen uygulanır; bağlantı zayıfsa çocuk Mola'yı açtığında uygulanır. Mola, Apple'ın Ekran Süresi sistemiyle çalışır. Aile özelliği aylık ya da yıllık abonelikle açılır; fiyat ülkeye göre değişir ve satın almadan önce App Store'da gösterilir; çocuğun telefonu ücret ödemez.",

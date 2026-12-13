@@ -134,6 +134,10 @@
       [
         "Szyfrowanie end-to-end",
         "Wiadomości między urządzeniami rodziny są szyfrowane na urządzeniach; nasz serwer nie może odczytać ich treści."
+      ],
+      [
+        "Gdy telefon zaginie",
+        "Rodzic może przywrócić rodzinę na nowym telefonie z tym samym kontem Apple (Pęk kluczy iCloud). Hasło odzyskiwania, pokazywane raz przy tworzeniu rodziny, odblokowuje telefon dziecka, gdy nie można skontaktować się z rodzicem."
       ]
     ],
     "note": "Przerwa albo nowa zasada od rodzica zostaje zastosowana, gdy na telefonie dziecka otworzy się aplikacja Mola. Mola działa z systemowym Czasem przed ekranem firmy Apple. Funkcja rodzinna działa w subskrypcji miesięcznej lub rocznej; telefon dziecka nic nie płaci.",

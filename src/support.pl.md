@@ -66,6 +66,20 @@ Dlatego Mola dzieli limit dzienny na osiem kroków i pokazuje pozostały czas z 
 Nie. Dane o użyciu nie opuszczają telefonu dziecka i my też ich nie widzimy. Mola nie jest narzędziem nadzoru; to
 narzędzie, które stosuje zasady ustalone wspólnie przez rodzinę.
 
+### Zgubiłem lub wymieniłem telefon. Czy mogę odzyskać rodzinę?
+
+Tak. Otwórz Mola na nowym telefonie z tym samym kontem Apple; jeśli Pęk kluczy iCloud jest włączony, pojawi się **Przywróć rodzinę**.
+Dzieci i zasady otworzą się, klucz rodziny zostanie wymieniony, a stary telefon nie będzie już mógł zarządzać rodziną. Jeśli Pęk
+kluczy iCloud jest wyłączony, nie jest to możliwe.
+
+### Czym jest hasło odzyskiwania i gdzie się go używa?
+
+To 25-znakowe hasło, pokazywane raz na ekranie rodzica przy tworzeniu rodziny; Mola go nie przechowuje ani nie wysyła
+na serwer. Gdy nie możesz skontaktować się z rodzicem ani z kontem Apple, wpisanie go w **Ustawienia → Zresetuj hasłem
+odzyskiwania** przywraca ten telefon do stanu z pierwszego uruchomienia: połączenie z rodziną, zasady i ochrona przed
+usuwaniem aplikacji zostają usunięte. Jeśli hasło zaginie, rodzic tworzy nowe w **Ustawienia → Utwórz nowe hasło odzyskiwania**;
+stare przestaje działać.
+
 ### Mój kafel jest pomalowany w połowie. Czy przepadł?
 
 Nie. Jeśli przerwiesz sesję skupienia w trakcie, kafel zostaje pomalowany w połowie, a w następnej sesji wracasz do
