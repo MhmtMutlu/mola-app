@@ -1,6 +1,6 @@
 # Mola Kullanım Koşulları
 
-**Yürürlük tarihi:** 9 Aralık 2026 · **Sürüm:** 1.2
+**Yürürlük tarihi:** 13 Aralık 2026 · **Sürüm:** 1.3
 
 ## Kısaca
 
@@ -64,6 +64,7 @@ Kurulumdan önce çocuğunuzla konuşmanızı öneririz: kuralları birlikte koy
     planlı kurallar telefonda kayıtlıdır ve bundan etkilenmez.
   - Ekran Süresi izni çocuğun cihazında Aile Paylaşımı'ndaki ebeveynin Apple hesabıyla onaylanmadıysa, izin
     Ayarlar'dan kapatılabilir ve uygulama silinebilir. Uygulama bu durumu açıkça söyler.
+- **Kurtarma parolası ebeveynin sorumluluğundadır.** Aile kurulurken bir kez gösterilir; Mola onu saklamaz, kaybedilirse yeniden gösteremez (ebeveyn Ayarlar'dan yenisini üretebilir). Parolayı bilen biri, ebeveyne ulaşılamadığında bir telefonu ilk açılışına döndürüp aile kurallarını ve uygulama silme korumasını kaldırabilir. Parolayı güvenli bir yerde saklamak ve çocuğunla paylaşmamak sana aittir.
 - Bu nedenlerle Mola'ya **çocuğunuzun güvenliğini sağlayan tek önlem olarak güvenmeyin.**
 
 ## 6. Ücret

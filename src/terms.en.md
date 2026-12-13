@@ -1,6 +1,6 @@
 # Mola Terms of Use
 
-**Effective date:** 9 December 2026 · **Version:** 1.2
+**Effective date:** 13 December 2026 · **Version:** 1.3
 
 This is a translation provided for convenience. The binding text is the Turkish version:
 https://mola.mm-apps.com/kosullar/
@@ -66,6 +66,7 @@ We recommend talking with your child before setup: when you set the rules togeth
     school, sleep and the daily limit are stored on the phone and are not affected by this.
   - If Screen Time access on the child's device was not approved with the Apple account of the parent in Family
     Sharing, the access can be turned off in Settings and the app can be deleted. The app says so plainly.
+- **The recovery code is the parent's responsibility.** It is shown once when the family is created; Mola does not store it and cannot show it again if it is lost (a parent can create a new one in Settings). Anyone who knows the code can return a phone to its first launch when no parent can be reached, which removes the family rules and the protection against deleting apps. Keeping the code somewhere safe and not sharing it with your child is up to you.
 - For these reasons, **do not rely on Mola as the only measure ensuring your child's safety.**
 
 ## 6. Price

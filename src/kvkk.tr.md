@@ -1,6 +1,6 @@
 # Mola KVKK Aydınlatma Metni
 
-**Yürürlük tarihi:** 9 Aralık 2026 · **Sürüm:** 1.1
+**Yürürlük tarihi:** 13 Aralık 2026 · **Sürüm:** 1.2
 
 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") madde 10 uyarınca hazırlanmıştır. Ayrıntılı bilgi Gizlilik
 Politikası'ndadır: https://mola.mm-apps.com/gizlilik/
@@ -38,6 +38,7 @@ otomatik yollarla toplanır.
   gönderim olmaz; kapatırsan, uygulamayı bir kez açtığında jeton sunucudan silinir ve gönderim durur. Çocuk telefonunun
   jetonu, ebeveynin verdiği mola ve kuralların anında ulaşması için gereklidir; çocuk aileden çıkarılırsa hemen silinir. Sana e-postayla yanıt verirken yanıtımız MailChannels (Kanada) üzerinden iletilir ve orada
   saklanmaz.
+- **Ebeveynin kendi iCloud'u:** Ebeveyn telefonu, aileyi yeni telefonda açabilmek için aile kaydını (kimlik, anahtarlar, çocukların adları ve kurallar) kendi Apple Hesabındaki iCloud Anahtar Zinciri'ne yazar. Bu kaydı biz almayız ve ona erişemeyiz; Apple, bu hizmette kendi koşulları ve politikası altında bağımsız çalışır. iCloud Anahtar Zinciri kapalıysa yazılmaz; ebeveynin ayrıldığında ya da sıfırladığında silinir.
 - Yetkili kamu kurumlarına yalnız hukuken zorunlu olan kadarı.
 
 ## 5. Saklama
